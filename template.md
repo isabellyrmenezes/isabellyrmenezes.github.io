@@ -3,7 +3,7 @@
 
 - **Alunas: Isabelly e Suellen.** 
 - **Turma: INFO11** 
-- **Repositório GitHub:** 
+- **Repositório GitHub: isabellyrmenezes.github.io** 
 
 ---
 
